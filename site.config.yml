@@ -1,0 +1,456 @@
+# =====================================================================================
+#  SITE.CONFIG.YML  -  the ONE file you edit to make this website yours.
+# =====================================================================================
+#  1. Change the text after each colon.   2. Swap the pictures in /photos (same file names, or
+#  update the paths below).   3. Save, push to GitHub, and the site rebuilds in about a minute.
+#
+#  Rules of thumb
+#   * Keep the indentation (the spaces at the start of each line) exactly as it is.
+#   * Wrap text in "quotes" if it contains a colon (:) or starts with a symbol.
+#   * Lines starting with # are notes to you. They never show on the site.
+#   * You can write {phone}, {email}, {company}, {short}, {city}, {region}, {state}, {street}
+#     and {hours} inside any text.
+#     They are replaced with the values from the "business" section, so you only type them once.
+#   * Text can contain a link like [words to click](page.html). A blank line starts a new paragraph
+#     (use "text: |-" instead of "text: >-" for a field that needs one).
+#   * To add a service, review, FAQ or town, copy one "- " item and edit the copy.
+#   * No prices are shown anywhere on this template. Add your own only if the client asks.
+# =====================================================================================
+
+# ---------- 1. SITE SETTINGS ----------------------------------------------------------
+site:
+  # The public web address of the finished site, with https:// and a final slash.
+  url: https://martialsystems.github.io/law-firm-demo/
+  # true  = shows "demo / fictional company" notices (for sales demos).
+  # false = a real client site: removes every demo notice.
+  demo: true
+  # Where the quote form sends requests. Leave "" and the form only shows a confirmation.
+  # Works with any form service that accepts a normal form post and returns JSON
+  # (for example Formspree or Web3Forms): paste the endpoint address they give you.
+  form_endpoint: ""
+  # Extra hidden fields some form services need, like  access_key: "your-key". Usually empty.
+  form_extra_fields: {}
+  # Show "Site by Martial Web Studios" in the footer of a real (demo: false) site.
+  show_credit: true
+
+# ---------- 2. BUSINESS ---------------------------------------------------------------
+business:
+  name: Hartwell Law Office
+  tagline: "{city}, {region} · general practice" # small line under the name in the header
+  short_name: Hartwell Law                                # short form used inside sentences
+  trade: law office                                   # used in demo notices and the privacy page
+  schema_type: LegalService                           # for Google. Leave as is.
+  phone: (641) 555-0142                               # 10 digits; every call button uses it
+  email: office@hartwelllaw.example
+  license: Serving individuals, families and small businesses # optional footer line, or ""
+  disclaimer: "This website gives general information only and is not legal advice. Visiting this site, using the chat helper or sending a message does not create an attorney-client relationship. Please don't send confidential details until we confirm in writing that we can help you." # optional notice shown above the form and at the bottom of every page, or ""
+  disclaimer_label: Not legal advice                 # bold label in front of the notice
+  address:
+    street: 9 Courthouse Square, Suite 2
+    city: Ashby Falls
+    state: IA
+    state_full: Iowa                                 # written out, used in titles
+    zip: "50000"
+  hours:                                              # one line per day or group of days
+    - days: Mon – Fri
+      time: 9:00 AM – 5:00 PM
+    - days: Sat – Sun
+      time: Closed
+  hours_note: Evening and Saturday consultations can sometimes be arranged. Just ask when you call.
+  social:                                             # delete a line you don't use, or leave url ""
+    - label: Facebook
+      url: ""
+    - label: LinkedIn
+      url: ""
+    - label: Google reviews
+      url: ""
+
+# ---------- 3. LOOK: colours and logo mark ---------------------------------------------
+theme:
+  primary: "#0f1e3d"        # dark colour: header marks, dark bands, footer accents. Must be dark.
+  accent: "#92400e"         # buttons and highlights. Must be dark enough for white text.
+  accent_light: "#fcd9a8"   # accent used on dark backgrounds. Optional.
+  link: ""                  # text link colour. Leave "" to use a darker accent.
+  heading_font: serif        # headline font: sans | serif | rounded (system fonts, nothing to download)
+  radius: 2                 # corner rounding in pixels: 0 = square, up to 24 = very round
+
+logo:
+  icon: scales              # tree | gable | house | hammer | wrench | drop | bolt | leaf | snowflake | flame | sparkle | cup | spine | paw | scissors | scales | chart
+
+# ---------- 4. BUTTON AND MENU WORDS ---------------------------------------------------
+labels:
+  nav_services: Practice areas
+  nav_process: Working together
+  nav_reviews: Client notes
+  nav_area: Visit
+  nav_faq: FAQ
+  services_heading: Where we can help                # heading above the services
+  call_label: Call the office                         # tiny label above the phone number in the header
+  cta_short: Request a meeting                        # header button, mobile bar, footer link
+  cta_long: Request a consultation                    # hero button
+  cta_request: Request a consultation                 # button in the bottom banner
+  cta_dock: Consult                                   # word on the floating contact bar
+  hours_heading: Office hours
+  address_label: "Office:"
+  faq_help: "Don't see yours? Call"
+
+# ---------- 5. HOME PAGE ---------------------------------------------------------------
+home:
+  search:                                             # what Google shows
+    title: "{company} | General Practice Law Office in {city}, {region}"
+    description: >-
+      A small-town law office in {city}, {region}, helping with wills and estates, real estate closings, family
+      matters, small business and everyday legal questions. Call {phone}. This site is not legal advice.
+    share_text: "A small law office in {city}, {region} for wills, real estate, family and small business matters."
+
+  hero:                                               # the first screen
+    layout: overlay                                   # split = text beside the photo, overlay = text over a full-width photo
+    eyebrow: "Law office · {city}, {region}"
+    headline: Straight answers to everyday legal questions.
+    intro: >-
+      A small general-practice office for families and local businesses. We explain things in plain language,
+      return calls promptly and tell you what to expect before we start.
+    highlights:                                       # three short proof points
+      - Plain-language advice
+      - Calls returned promptly
+      - Small-town service
+    photo: /photos/hero.jpg
+    photo_description: >-
+      Quiet law office with a large wooden desk, a green glass-shaded lamp, leather chairs and tall windows
+      with soft daylight
+    photo_caption: Our office on Courthouse Square
+
+  at_a_glance:                                        # the strip under the hero (4 items)
+    - title: General practice
+      detail: Families and local businesses
+    - title: Plain language
+      detail: No legal jargon
+    - title: Prompt replies
+      detail: Calls returned
+    - title: Clear next steps
+      detail: Before we start
+  services:
+    intro: >-
+      A general practice means you can bring us most everyday matters. If something is outside what we do, we'll say so
+      and point you to someone who can help.
+    items:                                            # each service has a photo; the last card can link to the extra page (section 6)
+      - title: Wills and estates
+        text: >-
+          Wills, powers of attorney, trusts and help for families after a loss. We explain the options and the paperwork,
+          one step at a time.
+        photo: /photos/estate.jpg
+        photo_description: Reading glasses resting on a stack of papers tied with a cream ribbon on a wooden desk
+        anchor: estates
+      - title: Real estate
+        text: >-
+          Help with buying, selling and closing on a home or land, including reviewing contracts and documents before you sign.
+        photo: /photos/house.jpg
+        photo_description: A set of house keys on a desk beside a small wooden model house
+        anchor: real-estate
+      - title: Family matters
+        text: >-
+          Guidance through changes in a family, handled with care and discretion. We'll explain the process and your options.
+        photo: /photos/meeting.jpg
+        photo_description: Empty conference table with leather chairs and a notepad in a bright meeting room
+        anchor: family
+      - title: Small business
+        text: >-
+          Starting a business, forming a company, and reviewing leases and agreements, so the paperwork supports your plans.
+        photo: /photos/sign.jpg
+        photo_description: A fountain pen resting on a blank sheet of paper on a clean desk
+        anchor: business
+      - title: General matters
+        text: |-
+          Contracts, document reviews and the questions that don't fit anywhere else. If you're not sure what kind of help you need, start here.
+
+          [What to expect at your consultation](first-meeting.html)
+        photo: /photos/books.jpg
+        photo_description: Tall wooden bookcase filled with leather-bound books and a rolling library ladder
+        anchor: general
+    last_card:
+      title: Not sure where your question fits?
+      text: >-
+        Tell us in a few general words what you need help with. We'll let you know whether we can help and
+        what to bring to a first meeting.
+      button: Request a consultation
+
+  band:                                               # the dark call-to-action band
+    label: Before your first meeting
+    headline: Know what to bring and what to expect.
+    text: >-
+      A short list of documents and questions makes your first consultation more useful. We'll tell you what we need
+      when we book, and explain how we work before you decide anything.
+    button: Read the consultation guide
+    photo: /photos/scales.jpg
+    photo_description: >-
+      Polished brass balance scale on a dark wooden table
+
+  why:
+    label: Why {short}
+    headline: A local office that takes the time.
+    text: >-
+      This office has served {city} for decades. We keep a small caseload so each client gets real attention,
+      and we try to make an unfamiliar process feel manageable.
+    points:
+      - title: Plain language
+        text: >-
+          We explain what's happening and why, without jargon, and answer questions as they come up.
+      - title: Prompt replies
+        text: >-
+          You shouldn't have to chase us. We return calls and emails promptly and tell you when to expect updates.
+      - title: No surprises
+        text: >-
+          We'll explain how we work and how fees are handled before you decide to go ahead.
+      - title: A local office
+        text: >-
+          We know the courthouse, the county offices and the people who help things run smoothly in {city}.
+  process:
+    headline: How we work together
+    steps:
+      - title: Request a consultation
+        text: >-
+          Call or use the form. Keep it general. Please don't send confidential details yet.
+      - title: We check whether we can help
+        text: >-
+          We make sure we're able to take on your matter and have no conflicts, then confirm in writing.
+      - title: Initial meeting
+        text: >-
+          We listen, ask questions, explain your options and tell you how we would work together.
+      - title: A written agreement
+        text: >-
+          If you decide to go ahead, we put the scope and fee arrangement in writing.
+      - title: We keep you informed
+        text: >-
+          You'll hear from us at each step, and you can reach us when you have questions.
+  reviews:
+    headline: Notes from clients
+    note: >-
+      Sample reviews written for this demo. A live site would show real reviews
+      with a link to where they were posted, in line with local rules on testimonials.
+    items:
+      - quote: >-
+          I was dreading the paperwork after my father passed. They explained each step in plain English and
+          returned every call. It made a hard time easier.
+        name: Carol M.
+        town: Ashby Falls
+        job: estate matter
+      - quote: >-
+          They went through the purchase contract line by line before we signed. We understood exactly what we were agreeing to.
+        name: Luis and Dana P.
+        town: Pike Meadow
+        job: home purchase
+      - quote: >-
+          Helpful, direct and organized. They helped me set up my business and answered my questions without making me feel silly.
+        name: Ben S.
+        town: Wren Hollow
+        job: new business
+  service_area:
+    headline: "{city} and the surrounding towns"
+    text: >-
+      We're on Courthouse Square in {city}, a short walk from the county offices. Parking is free on the square, and
+      the office is accessible from street level.
+    towns:
+      - Ashby Falls
+      - Pike Meadow
+      - Wren Hollow
+      - Dunmore
+      - East Calder
+      - Larkspur
+      - Mill Ridge
+      - Oxbow
+      - Sutter's Bend
+      - Somewhere else
+  faq:
+    headline: Common questions
+    items:
+      - question: Is the information on this website legal advice?
+        answer: >-
+          No. This website gives general information only. It is not legal advice, and using the site or sending a message
+          doesn't create an attorney-client relationship. Only a signed agreement with us does that.
+      - question: Can I send you details about my situation?
+        answer: >-
+          Please keep your first message general, and don't send documents or confidential information until we've
+          confirmed in writing that we can help you. Until then, we can't promise to keep it confidential.
+      - question: What should I bring to a consultation?
+        answer: >-
+          It depends on your matter. We'll tell you when we book. See [your consultation](first-meeting.html) for general suggestions.
+      - question: How do you charge?
+        answer: >-
+          The site doesn't list fees. We'll explain how fees are handled and put them in writing before you decide to go ahead.
+      - question: Do you handle every kind of case?
+        answer: >-
+          No. We're a general-practice office and handle the matters listed on this page. If your matter is outside what we do,
+          we'll say so and, where we can, suggest where to look.
+      - question: I've received court papers. What should I do?
+        answer: >-
+          Court papers often have deadlines. Call us or another attorney right away. Don't wait for a reply to a web form.
+      - question: Do you meet in the evening or on weekends?
+        answer: >-
+          Sometimes. Ask when you call and we'll see what we can arrange.
+  bottom_banner:
+    headline: Have a legal question?
+    text: >-
+      Request a consultation and we'll reply within one business day. For urgent deadlines, please call.
+
+# ---------- 6. EXTRA PAGE (the third page of the site) ---------------------------------
+# This page is linked from the menu and the dark band on the home page. Rewrite it
+# for any page that helps a customer get ready, like a checklist or a how-it-works page.
+feature:
+  slug: first-meeting                  # page address: yoursite/<this-name>.html
+  nav_label: Your consultation         # word in the top menu
+  menu_label: Your consultation
+  title: What to expect at your consultation
+  meta_description: >-
+    How a first consultation works at {company} in {city}, {state}, and what to bring. This page is general information, not legal advice.
+  intro: >-
+    A first meeting is a chance for us to listen and for you to decide whether we're a good fit. Here's how it works and
+    how to prepare. This is general information, not legal advice.
+  call_button: Call
+  book_button: Request a consultation
+  checklist:
+    headline: How to prepare
+    items:
+      - title: Write down the basics
+        text: A short timeline of what happened or what you're planning, with names and dates, helps us get up to speed quickly.
+      - title: Gather your documents
+        text: Contracts, letters, notices or other papers connected to your matter. We'll tell you what's useful when we book.
+      - title: List your questions
+        text: Write down what you most want to know, so nothing gets forgotten once we're talking.
+      - title: Bring photo ID
+        text: We're required to confirm who we're working with before we take on a matter.
+      - title: Think about what you'd like to happen
+        text: Knowing your goals helps us explain which options make sense.
+    photo: /photos/meeting.jpg
+    photo_description: >-
+      Empty conference table with leather chairs and a notepad in a bright meeting room
+    caption: Meetings are held in our conference room on Courthouse Square.
+  signs:
+    headline: Act quickly if
+    intro: "These situations often have strict deadlines:"
+    items:
+      - You've been served with court papers or a notice
+      - You've received a letter with a response date
+      - You're about to sign a contract, lease or closing document
+      - A deadline for a form or filing is coming up
+      - You aren't sure whether a deadline applies to you
+    outro: >-
+      Deadlines can pass quickly. Don't wait for a reply to a web form. Call us or another attorney right away.
+    photo: /photos/sign.jpg
+    photo_description: A fountain pen resting on a blank sheet of paper on a clean desk
+    caption: Please read before you sign.
+  steps:
+    headline: How a consultation works
+    intro: Here's what usually happens.
+    items:
+      - title: You contact us
+        text: Call or send a general request. Please don't include confidential details yet.
+      - title: We check for conflicts
+        text: We make sure we can take on your matter and confirm in writing before you share details.
+      - title: We meet
+        text: We listen, ask questions and explain the process and your options in plain language.
+      - title: We explain how we'd work with you
+        text: That includes what we'd do, what we'd need from you and how fees are handled.
+      - title: You decide
+        text: There's no pressure. You can take time before deciding to go ahead.
+    note:
+      title: No attorney-client relationship until we agree
+      text: >-
+        Requesting a consultation or chatting with the site doesn't make us your attorneys. That begins only when we both agree
+        in writing.
+
+# ---------- 7. REQUEST FORM PAGE ---------------------------------------------------------
+estimate:
+  title: Request a consultation
+  meta_description: >-
+    Request a consultation with {company} in {city}, {state}. This site is general information only, not legal advice. Call {phone}.
+  heading: Request a consultation
+  intro: >-
+    Tell us in general terms how we can help. The office will reply within one business day. Please don't include
+    confidential details, since sending this form doesn't create an attorney-client relationship.
+  needs_legend: What kind of matter is it?
+  needs:                               # tap-to-choose options (value is what gets sent)
+    - Will or estate planning
+    - Estate after a loss
+    - Real estate
+    - Family matter
+    - Small business
+    - Something else
+  selects:                             # up to two extra drop-down questions
+    - name: contact_by
+      label: How should we reach you?
+      options: [Phone, Email, Either]
+    - name: timing
+      label: How soon do you need help?
+      options: [Just planning ahead, Within a month, As soon as possible]
+  radios:                              # extra choose-one questions
+    - name: deadline
+      legend: Is there a court date or deadline in the next 30 days?
+      options: ["Yes", "No", Not sure]
+      default: Not sure
+    - name: time
+      legend: Best time to reach you
+      options:
+        - Morning
+        - Afternoon
+        - {value: Evening, label: After 5 PM}
+        - {value: Any, label: Any time}
+      default: Any
+  note_label: Briefly, how can we help?
+  note_hint: Keep it general, for example "I'd like to talk about a will for my family". Please don't include confidential details.
+  submit_label: Send request
+  done_title: Request received
+  done_text: Thanks. We have your request and will reply within one business day. Sending this form did not create an attorney-client relationship.
+  urgent:                              # the dark box beside the form
+    title: Court papers or a deadline?
+    text: Please call us right away. This form isn't monitored for urgent matters, and sending it doesn't create an attorney-client relationship.
+  next_steps:
+    - We reply within one business day.
+    - We check whether we can help and have no conflicts.
+    - We set a time to meet and tell you what to bring.
+  ask_address: false                 # false = leave the street address box off the form
+
+# ---------- 8. CHAT HELPER ---------------------------------------------------------------
+# The little chat button answers common questions from the text below (in demo mode, no AI,
+# nothing is sent anywhere). "k" = words a visitor might type, "a" = the answer,
+# "n" = optional follow-up question ("c: true" also offers to leave contact details).
+chat:
+  greeting: Hi! I can answer general questions about our office, practice areas and hours. I can't give legal advice.
+  fallback: I'm not sure about that one, and I can't give legal advice. Leave your details below and the office will get back to you, or call {phone}.
+  leadAsk: Happy to help. Leave your name and a phone number or email below, and keep it general. Please don't include confidential details.
+  leadThanks: Thanks{name}! On the live site, your details would go to the office by email and someone would be in touch. This does not create an attorney-client relationship.
+  noItem: I don't see "{thing}" listed on this site, so I can't answer that. Leave your details below and the office will get back to you.
+  noItemGeneric: I don't see that on this site, but the office can answer it. Leave your details below and they'll get back to you.
+  contactIntro: The office will get back to you.
+  noteHint: Keep it general and don't include confidential details. (300 characters max)
+  no_price: The site doesn't list fees or prices. Leave your details below, or call the office, and they'll explain how fees work before you decide.
+  items:                               # answers about specific services
+    - k: [will, wills, estate, estates, trust, probate, power of attorney, inheritance, executor]
+      a: We help with wills, powers of attorney, trusts and estates after a loss. See [wills and estates](./#estates).
+    - k: [real estate, house, home, closing, purchase, buying, selling, land, deed, lease]
+      a: We help with buying, selling and closing on a home or land. See [real estate](./#real-estate).
+    - k: [family, divorce, custody, adoption, guardianship]
+      a: We help with family matters, handled with care and discretion. See [family matters](./#family).
+    - k: [business, company, llc, startup, contract, contracts, agreement]
+      a: We help with forming a business and reviewing leases and agreements. See [small business](./#business).
+    - k: [consultation, consult, meeting, appointment, book, schedule, request, bring]
+      free: true
+      a: You can request a consultation on [the consultation page](estimate.html). Here's [what to expect and what to bring](first-meeting.html).
+      contact: true
+  answers:                             # general answers; "priority: true" is checked first
+    - k: [hour, open, close, saturday, sunday, weekend, when]
+      a: "The office is open {hours}."
+      n: {q: "Want to request a consultation?", c: true}
+    - k: [price, cost, how much, expensive, rates, fee, fees, retainer, free consultation]
+      a: The site doesn't list fees or prices. Call the office and they'll explain how fees work. See [the FAQ](./#faq).
+      n: {q: "Want the office to get back to you?", c: true}
+    - k: [legal advice, advice, should i, can i sue, sue, lawsuit, my case, am i, do i have a case, is it legal, illegal, rights]
+      a: I can't give legal advice, and this chat doesn't create an attorney-client relationship. Please request a consultation or call the office.
+      n: {q: "Want the office to get back to you?", c: true}
+    - k: [urgent, emergency, deadline, court papers, served, summons, arrested]
+      a: Court papers and deadlines can be time-sensitive. Please call {phone} right away, or contact another attorney if we're closed.
+    - k: [area, where, parking, park, address, location, directions]
+      a: We're at {street}, {city}, with free parking on the square. See [visit](./#area).
+    - k: [phone, call, contact, email, text]
+      a: Call {phone}, or email {email}. Please don't send confidential details by email.
+    - k: [hi, hello, hey]
+      a: Hi! I can answer general questions about the office. I can't give legal advice.
