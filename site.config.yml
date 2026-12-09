@@ -424,9 +424,9 @@ chat:
   noteHint: Keep it general and don't include confidential details. (300 characters max)
   no_price: The site doesn't list fees or prices. Leave your details below, or call the office, and they'll explain how fees work before you decide.
   items:                               # answers about specific services
-    - k: [will, wills, estate, estates, trust, probate, power of attorney, inheritance, executor]
+    - k: [wills, a will, last will, estate, estates, trust, probate, power of attorney, inheritance, executor]
       a: We help with wills, powers of attorney, trusts and estates after a loss. See [wills and estates](./#estates).
-    - k: [real estate, house, home, closing, purchase, buying, selling, land, deed, lease]
+    - k: [real estate, house, closing, purchase, buying a home, selling a home, buy a home, sell a home, deed]
       a: We help with buying, selling and closing on a home or land. See [real estate](./#real-estate).
     - k: [family, divorce, custody, adoption, guardianship]
       a: We help with family matters, handled with care and discretion. See [family matters](./#family).
