@@ -40,8 +40,8 @@ business:
   short_name: Hartwell Law                                # short form used inside sentences
   trade: law office                                   # used in demo notices and the privacy page
   schema_type: LegalService                           # for Google. Leave as is.
-  phone: (641) 555-0142                               # 10 digits; every call button uses it
-  email: office@hartwelllaw.example
+  phone: (219) 207-2847                               # 10 digits; every call button uses it
+  email: Sam@martialsys.net
   license: Serving individuals, families and small businesses # optional footer line, or ""
   disclaimer: "This website gives general information only and is not legal advice. Visiting this site, using the chat helper or sending a message does not create an attorney-client relationship. Please don't send confidential details until we confirm in writing that we can help you." # optional notice shown above the form and at the bottom of every page, or ""
   disclaimer_label: Not legal advice                 # bold label in front of the notice
